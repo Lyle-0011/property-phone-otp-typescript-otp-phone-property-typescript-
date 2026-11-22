@@ -1,0 +1,19 @@
+# property-phone-otp-typescript-otp-phone-property-typescript-
+
+> Typed property-management phone OTP service with Zod validation and delivery status.
+
+## What this repository proves
+
+User outcome: A focused architecture example for typed phone OTP login and delivery-state handling.
+Use case: property tenant login
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.phone.send_code`
+
+Infrai capabilities used: auth.phone.send_code, sms.status
+Runnable entry points: see README.md
+Verification sources: `src/otp-property-service.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
